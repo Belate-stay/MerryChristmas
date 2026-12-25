@@ -8,6 +8,9 @@
 </p>
 
 <p>
+  <a href="https://belate-stay.github.io/MerryChristmas/">
+    <img src="https://img.shields.io/badge/✨_在线立即体验-Live_Demo-ff7eb6?style=for-the-badge&logo=githubpages&logoColor=ffffff&labelColor=1b2338" alt="Live Demo on GitHub Pages" />
+  </a>
   <a href="https://github.com/Belate-stay/MerryChristmas/releases/latest">
     <img src="https://img.shields.io/badge/Release-v1.0.0_下载模板-f0cf88?style=for-the-badge&logo=github&logoColor=120e07&labelColor=1b2338" alt="Release v1.0.0" />
   </a>
@@ -20,7 +23,9 @@
 </p>
 
 <p>
-  <a href="https://github.com/Belate-stay/MerryChristmas/releases/latest">立即下载 HTML 模板</a>
+  <a href="https://belate-stay.github.io/MerryChristmas/"><strong>✦ 在线直接游玩（无需下载）</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Belate-stay/MerryChristmas/releases/latest">下载离线模板</a>
   &nbsp;·&nbsp;
   <a href="#-宣传片预览--trailer-preview">宣传片预览</a>
   &nbsp;·&nbsp;
@@ -35,9 +40,11 @@
 
 <br />
 
-<img src="./assets/preview-island-vista.png" alt="NOCTIS NOEL · 命运圣夜浮屿全景与烟花星尘" width="100%" />
+<a href="https://belate-stay.github.io/MerryChristmas/">
+  <img src="./assets/preview-island-vista.png" alt="NOCTIS NOEL · 命运圣夜浮屿全景与烟花星尘" width="100%" />
+</a>
 
-<p><sub>▲ 命运齿轮苏醒、七座浮空群岛齐明、瀑布倾泻星海，五彩礼花与定制星尘祝福在极光夜空中绽放</sub></p>
+<p><sub>▲ 点击上方封面即可进入 <a href="https://belate-stay.github.io/MerryChristmas/">GitHub Pages 在线体验版</a>（命运齿轮苏醒、七座浮空群岛齐明、五彩礼花与定制星尘祝福）</sub></p>
 
 </div>
 
@@ -124,7 +131,9 @@
 
 ## 🚀 快速定制专属版本 · Quick Customization
 
-> 完整的单文件模板、提示词与游玩说明均已打包发布在 [**Releases**](https://github.com/Belate-stay/MerryChristmas/releases/latest) 页面，点击即可直接下载。
+> 🌐 **在线体验**：无需下载，直接点击 [**https://belate-stay.github.io/MerryChristmas/**](https://belate-stay.github.io/MerryChristmas/) 即可在浏览器中开启完整 3D 圣诞浮空岛体验（推荐开启声音，按 `M` 可随时静音）。
+>
+> 📦 **离线定制包**：完整的单文件模板、提示词与游玩说明均已打包发布在 [**Releases**](https://github.com/Belate-stay/MerryChristmas/releases/latest) 页面，点击即可直接下载。
 
 ### 第一步：下载开源模板包
 前往 [**Releases (v1.0.0)**](https://github.com/Belate-stay/MerryChristmas/releases/latest) 下载：
