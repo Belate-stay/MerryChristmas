@@ -22,7 +22,9 @@
 <p>
   <a href="https://github.com/Belate-stay/MarryChristmas/releases/latest">立即下载 HTML 模板</a>
   &nbsp;·&nbsp;
-  <a href="#-视觉预览--visual-showcase">视觉预览</a>
+  <a href="#-宣传片预览--trailer-preview">宣传片预览</a>
+  &nbsp;·&nbsp;
+  <a href="#-视觉预览--visual-showcase">视觉截图</a>
   &nbsp;·&nbsp;
   <a href="#-快速定制专属版本--quick-customization">AI 一键定制</a>
   &nbsp;·&nbsp;
@@ -37,6 +39,28 @@
 
 <p><sub>▲ 命运齿轮苏醒、七座浮空群岛齐明、瀑布倾泻星海，五彩礼花与定制星尘祝福在极光夜空中绽放</sub></p>
 
+</div>
+
+---
+
+## 🎬 宣传片预览 · Trailer Preview
+
+<div align="center">
+  <a href="https://github.com/Belate-stay/MarryChristmas/releases/download/v1.0.0/MarryChristmas_Promo_1080p60.mp4">
+    <img src="./assets/promo-preview.gif" alt="NOCTIS NOEL · MarryChristmas 60fps 宣传片动态预览" width="100%" />
+  </a>
+  <p>
+    <sub>▲ 59 秒一镜到底高光动图预览（无剧透）：孤烛暗夜 → 虚空船渡星海 → 点亮小岛 → 命运齿轮转动 → 圣诞树与多彩礼花 → 钥匙开门开灯暖屋 → 流金手写晚安</sub>
+  </p>
+  <p>
+    <a href="https://github.com/Belate-stay/MarryChristmas/releases/download/v1.0.0/MarryChristmas_Promo_1080p60.mp4">
+      <img src="https://img.shields.io/badge/▶_下载完整有声宣传片-1080p_60fps_母片-f0cf88?style=for-the-badge&labelColor=1b2338" alt="1080p60 Master Promo" />
+    </a>
+    &nbsp;
+    <a href="https://github.com/Belate-stay/MarryChristmas/releases/download/v1.0.0/MarryChristmas_Promo_720p_Preview.mp4">
+      <img src="https://img.shields.io/badge/▶_轻量快速预览版-720p_60fps_有声版-70b8ff?style=for-the-badge&labelColor=1b2338" alt="720p60 Web Preview" />
+    </a>
+  </p>
 </div>
 
 ---
@@ -93,6 +117,7 @@
 | **五幕非线性电影级运镜** | 点亮瞬间自动拉远展现命运齿轮苏醒与旋转 → 俯冲大圣诞树 → 环绕注水成河与虚空瀑布 → 全景五彩拖尾礼花与星尘字 → 平滑回落角色视角 |
 | **群岛航行与智能 A\* 寻路** | 地面 2D A\* 最短路径自动绕障（点击中途可随时改道）、虚空船弧线防穿岛绕行与自动靠岸下船、小岛局部避障寻路 |
 | **室内外统一双层小屋** | 首次持钥匙开门触发 5 段式连贯过场动画（放蜡烛 → 开门入暗室 → 拨动玄关黄铜开关 → 满屋亮起）；室内支持 360° 智能隐墙镜头、跨层上下楼、沙发就坐与二楼卧床安睡 |
+| **沉浸式原声与 27 组 CC0 触发音效** | 内嵌完整钢琴与小提琴单曲循环 BGM（离线零延迟播放，按 `M` 可静音），并集成 **27 组开源 CC0 真实物理音效**（雪地/木栈道脚步、点击光波、物体悬停、虚空船木质嘎吱与航行、点亮小岛水晶钟、命运齿轮钟鸣、圣诞树竖琴星辉、瀑布流水、多彩烟花、钥匙开锁、推木门、墙壁开关咔哒、室内壁炉柴火等），全部按曲目调性融合无突兀感 |
 | **极简一处全同步定制** | 仅修改文件顶部 `window.GIFT_CONFIG`，即可同步更新**雪地手写刻字、命运齿轮黄铜浮雕、虚空船帆印记、烟花星空星尘字、祝福字幕、晚安手写页与双宝箱密码** |
 
 ---
@@ -103,9 +128,10 @@
 
 ### 第一步：下载开源模板包
 前往 [**Releases (v1.0.0)**](https://github.com/Belate-stay/MarryChristmas/releases/latest) 下载：
-- `MarryChristmas_Template_xxx.html` — 开源公共模板（默认名称 `xxx`，两座宝箱默认**无密码**，直接可玩）
+- `MarryChristmas_Template_xxx.html` — 开源公共模板（内嵌单曲循环 BGM 与 27 组 CC0 真实音效，默认名称 `xxx`，两座宝箱默认**无密码**，双击离线即玩）
 - `专属修改提示词模板.md` — 交给任意 AI Agent 一键替换名字与密码的提示词
 - `游玩说明.md` — 不剧透的玩法与操控说明（可直接发给收礼人）
+- `MarryChristmas_Promo_1080p60.mp4` / `MarryChristmas_Promo_720p_Preview.mp4` — 完整 60fps 有声宣传片（母片 & 轻量预览版）
 
 ### 第二步：定制名字与宝箱密码（二选一）
 
