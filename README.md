@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>✦ NOCTIS NOEL · MarryChristmas ✦</h1>
+<h1>✦ NOCTIS NOEL · MerryChristmas ✦</h1>
 
 <p>
   <strong>一座漂浮于星海之上的 3D 奇幻圣诞浮空岛</strong><br />
@@ -8,7 +8,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/Belate-stay/MarryChristmas/releases/latest">
+  <a href="https://github.com/Belate-stay/MerryChristmas/releases/latest">
     <img src="https://img.shields.io/badge/Release-v1.0.0_下载模板-f0cf88?style=for-the-badge&logo=github&logoColor=120e07&labelColor=1b2338" alt="Release v1.0.0" />
   </a>
   <a href="./LICENSE">
@@ -20,7 +20,7 @@
 </p>
 
 <p>
-  <a href="https://github.com/Belate-stay/MarryChristmas/releases/latest">立即下载 HTML 模板</a>
+  <a href="https://github.com/Belate-stay/MerryChristmas/releases/latest">立即下载 HTML 模板</a>
   &nbsp;·&nbsp;
   <a href="#-宣传片预览--trailer-preview">宣传片预览</a>
   &nbsp;·&nbsp;
@@ -46,18 +46,18 @@
 ## 🎬 宣传片预览 · Trailer Preview
 
 <div align="center">
-  <a href="https://github.com/Belate-stay/MarryChristmas/releases/download/v1.0.0/MarryChristmas_Promo_1080p60.mp4">
-    <img src="./assets/promo-preview.gif" alt="NOCTIS NOEL · MarryChristmas 60fps 宣传片动态预览" width="100%" />
+  <a href="https://github.com/Belate-stay/MerryChristmas/releases/download/v1.0.0/MerryChristmas_Promo_1080p60.mp4">
+    <img src="./assets/promo-preview.gif" alt="NOCTIS NOEL · MerryChristmas 60fps 宣传片动态预览" width="100%" />
   </a>
   <p>
     <sub>▲ 59 秒一镜到底高光动图预览（无剧透）：孤烛暗夜 → 虚空船渡星海 → 点亮小岛 → 命运齿轮转动 → 圣诞树与多彩礼花 → 钥匙开门开灯暖屋 → 流金手写晚安</sub>
   </p>
   <p>
-    <a href="https://github.com/Belate-stay/MarryChristmas/releases/download/v1.0.0/MarryChristmas_Promo_1080p60.mp4">
+    <a href="https://github.com/Belate-stay/MerryChristmas/releases/download/v1.0.0/MerryChristmas_Promo_1080p60.mp4">
       <img src="https://img.shields.io/badge/▶_下载完整有声宣传片-1080p_60fps_母片-f0cf88?style=for-the-badge&labelColor=1b2338" alt="1080p60 Master Promo" />
     </a>
     &nbsp;
-    <a href="https://github.com/Belate-stay/MarryChristmas/releases/download/v1.0.0/MarryChristmas_Promo_720p_Preview.mp4">
+    <a href="https://github.com/Belate-stay/MerryChristmas/releases/download/v1.0.0/MerryChristmas_Promo_720p_Preview.mp4">
       <img src="https://img.shields.io/badge/▶_轻量快速预览版-720p_60fps_有声版-70b8ff?style=for-the-badge&labelColor=1b2338" alt="720p60 Web Preview" />
     </a>
   </p>
@@ -67,7 +67,7 @@
 
 ## ✨ 项目简介
 
-**MarryChristmas（NOCTIS NOEL · 命运圣夜浮屿）** 是一个**纯单文件、双击即可离线运行**的交互式 3D 圣诞礼盒网页。
+**MerryChristmas（NOCTIS NOEL · 命运圣夜浮屿）** 是一个**纯单文件、双击即可离线运行**的交互式 3D 圣诞礼盒网页。
 
 整座世界以 **Blender 5.0 精细建模（38 套手工资产 + 骨骼蒙皮角色）** 搭配 **Three.js WebGL 自定义着色器与物理引擎** 构筑，内置原声氛围音效与完整电影级运镜。你可以把它当作一份独一无二的电子圣诞礼物，只需替换最顶部的几行配置（或交给你的 AI Agent 一键修改），就能生成写满专属姓名、印记与密码谜题的个人定制版。
 
@@ -124,22 +124,22 @@
 
 ## 🚀 快速定制专属版本 · Quick Customization
 
-> 完整的单文件模板、提示词与游玩说明均已打包发布在 [**Releases**](https://github.com/Belate-stay/MarryChristmas/releases/latest) 页面，点击即可直接下载。
+> 完整的单文件模板、提示词与游玩说明均已打包发布在 [**Releases**](https://github.com/Belate-stay/MerryChristmas/releases/latest) 页面，点击即可直接下载。
 
 ### 第一步：下载开源模板包
-前往 [**Releases (v1.0.0)**](https://github.com/Belate-stay/MarryChristmas/releases/latest) 下载：
-- `MarryChristmas_Template_xxx.html` — 开源公共模板（内嵌单曲循环 BGM 与 27 组 CC0 真实音效，默认名称 `xxx`，两座宝箱默认**无密码**，双击离线即玩）
+前往 [**Releases (v1.0.0)**](https://github.com/Belate-stay/MerryChristmas/releases/latest) 下载：
+- `MerryChristmas_Template_xxx.html` — 开源公共模板（内嵌单曲循环 BGM 与 27 组 CC0 真实音效，默认名称 `xxx`，两座宝箱默认**无密码**，双击离线即玩）
 - `专属修改提示词模板.md` — 交给任意 AI Agent 一键替换名字与密码的提示词
 - `游玩说明.md` — 不剧透的玩法与操控说明（可直接发给收礼人）
-- `MarryChristmas_Promo_1080p60.mp4` / `MarryChristmas_Promo_720p_Preview.mp4` — 完整 60fps 有声宣传片（母片 & 轻量预览版）
+- `MerryChristmas_Promo_1080p60.mp4` / `MerryChristmas_Promo_720p_Preview.mp4` — 完整 60fps 有声宣传片（母片 & 轻量预览版）
 
 ### 第二步：定制名字与宝箱密码（二选一）
 
 #### 方式 A · 交给你的 AI Agent 一键修改（推荐）
-直接把下载的 `MarryChristmas_Template_xxx.html` 连同 [`专属修改提示词模板.md`](./专属修改提示词模板.md) 发给你的 AI（如 Claude / ChatGPT / Gemini / Cursor / Codex 等），填好收礼人名字和可选宝箱密码，AI 即可为你生成完整的专属单文件 HTML。
+直接把下载的 `MerryChristmas_Template_xxx.html` 连同 [`专属修改提示词模板.md`](./专属修改提示词模板.md) 发给你的 AI（如 Claude / ChatGPT / Gemini / Cursor / Codex 等），填好收礼人名字和可选宝箱密码，AI 即可为你生成完整的专属单文件 HTML。
 
 #### 方式 B · 手动修改顶部配置（10 秒完成）
-用任意文本编辑器打开 `MarryChristmas_Template_xxx.html`，找到文件**最顶部第 10~20 行**的 `window.GIFT_CONFIG`：
+用任意文本编辑器打开 `MerryChristmas_Template_xxx.html`，找到文件**最顶部第 10~20 行**的 `window.GIFT_CONFIG`：
 
 ```html
 <!-- ==================== GIFT_CONFIG_START ==================== -->
